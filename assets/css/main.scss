@@ -36,3 +36,21 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Alinear el menú a la derecha en pantallas grandes */
+@media (min-width: 1024px) {
+  .greedy-nav {
+    padding-left: 280px;
+  }
+
+  .greedy-nav .visible-links {
+    margin-left: auto;
+  }
+
+  .greedy-nav .visible-links > li:first-child {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    padding-right: 0;
+  }
+}
