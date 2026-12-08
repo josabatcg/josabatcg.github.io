@@ -23,7 +23,7 @@ repository               : "josabatcg/josabatcg.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "perfil.png"
+  avatar           : "perfil.jpg"
   name             : "Josabat Chavez Garcia"
   pronouns         : # example: "she/her"  
   bio              : "Master's student in Economics (ILADES - Universidad Alberto Hurtado)"
