@@ -28,3 +28,15 @@ main:
     
   #- title: "Guide"
   #  url: /markdown/
+main_es:
+  - title: "Investigación"
+    url: /publications/
+
+  - title: "Docencia"
+    url: /teaching/
+
+  - title: "Portafolio"
+    url: /portfolio/
+
+  - title: "CV"
+    url: /cv/
