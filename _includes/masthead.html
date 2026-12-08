@@ -17,6 +17,21 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
+                    {% if page.translation_url %}
+            <li class="masthead__menu-item persist">
+              {% if page.lang == "es" %}
+                <a href="{{ page.translation_url | relative_url }}"
+                   lang="en"
+                   hreflang="en"
+                   aria-label="View this page in English">EN</a>
+              {% else %}
+                <a href="{{ page.translation_url | relative_url }}"
+                   lang="es"
+                   hreflang="es"
+                   aria-label="Ver esta página en español">ES</a>
+              {% endif %}
+            </li>
+          {% endif %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
           </li>
