@@ -9,7 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-Education
 
 ## Education
 
@@ -22,22 +21,22 @@ Universidad Mayor de San Andrés, La Paz, Bolivia (2022).
 **B.A. in Political Science and Public Management**  
 Universidad Mayor de San Andrés, La Paz, Bolivia (2019).
 
-#Work experience
-#======
-#* Spring 2024: Academic Pages Collaborator
-#  * GitHub University
-#  * Duties includes: Updates and improvements to template
-#  * Supervisor: The Users
+{#Work experience}
+{#======}
+{#* Spring 2024: Academic Pages Collaborator}
+{#  * GitHub University}
+{#  * Duties includes: Updates and improvements to template}
+{#  * Supervisor: The Users}
 
-#* Fall 2015: Research Assistant
-#  * GitHub University
-#  * Duties included: Merging pull requests
-#  * Supervisor: Professor Hub
+{#* Fall 2015: Research Assistant}
+{#  * GitHub University}
+{#  * Duties included: Merging pull requests}
+{#  * Supervisor: Professor Hub}
 
-#* Summer 2015: Research Assistant
-#  * GitHub University
-#  * Duties included: Tagging issues
-#  * Supervisor: Professor Git
+{#* Summer 2015: Research Assistant}
+{#  * GitHub University}
+{#  * Duties included: Tagging issues}
+{#  * Supervisor: Professor Git}
   
 #Skills
 #======
